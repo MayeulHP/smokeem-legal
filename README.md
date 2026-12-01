@@ -1,7 +1,7 @@
 # Smoke'Em legal pages
 
-Privacy policy of the Meta Quest game Smoke'Em: https://smokeem-vr.com/privacy/
+The privacy policy of the Meta Quest game Smoke'Em is at https://smokeem-vr.com/privacy/
 
-(This repo's copy also stays at https://mayeulhp.github.io/smokeem-legal/privacy for links already given out.)
+This repo's pages (https://mayeulhp.github.io/smokeem-legal/ and /privacy) only redirect there, for links already given out.
 
-Questions or data requests: open an issue here.
+Questions or data requests: privacy@smokeem-vr.com
